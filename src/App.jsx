@@ -3,6 +3,7 @@ import Container from './components/Container';
 import BookOrder from './components/BookOrder';
 import CardsControlled from './components/CardsControlled';
 import CardsUncontrolled from './components/CardsUncontrolled';
+import Timer from './components/Timer';
 import './App.css';
 
 const INITIAL_CARDS = [
@@ -65,6 +66,7 @@ export default function App() {
                 <BookOrder />
                 <CardsControlled cards={INITIAL_CARDS} />
                 <CardsUncontrolled cards={INITIAL_CARDS} />
+                <Timer />
             </main>
         </div>
     );
