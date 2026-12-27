@@ -288,3 +288,59 @@
     flex-wrap: wrap;
     gap: 10px;
 }
+
+.quotes-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.quote-select {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+}
+
+.quote-card {
+    margin: 0;
+    padding: 18px 20px;
+    border-left: 4px solid #2563eb;
+    border-radius: 8px;
+    background-color: #f8fafc;
+}
+
+.quote-card__text {
+    margin: 0 0 10px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.quote-card__author {
+    font-size: 14px;
+    color: #4b5563;
+    text-align: right;
+}
+
+.quotes-status {
+    margin: 0;
+    color: #6b7280;
+}
+
+.quotes-error {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+}
+
+.quotes-error p {
+    margin: 0;
+}
